@@ -301,3 +301,5 @@ create table mydata
 
 )
 ```
+
+![[Pasted image 20261124132850.png]]

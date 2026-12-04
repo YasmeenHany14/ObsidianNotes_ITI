@@ -12,3 +12,4 @@ Operator perceeding
 
 
 ![[Pasted image 20261111095539.png]]
+![[Pasted image 20261130085506.png]]

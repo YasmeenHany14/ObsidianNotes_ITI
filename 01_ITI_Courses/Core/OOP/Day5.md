@@ -19,7 +19,7 @@
 ## Is cpp pure oop?
 * No
 	1. Standalone methods
-	2. s
+	2. Friend functions
 
 ### Using namespace std
 * Logical grouping for one or more data types with specific names to achieve performance and identity
